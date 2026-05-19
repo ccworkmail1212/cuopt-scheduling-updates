@@ -12,6 +12,7 @@
 | [`scheduling-update.patch`](scheduling-update.patch) | 198KB | `git am` 格式，含 commit metadata |
 | [`scheduling-update.diff`](scheduling-update.diff) | 209KB | 純 unified diff，用 `patch -p1` 套（不需 git） |
 | [`HOW_TO_APPLY.md`](HOW_TO_APPLY.md) | — | 三種方式的詳細步驟 + 衝突排除 |
+| [`COMMIT_ANALYSIS_2026-05-19.md`](COMMIT_ANALYSIS_2026-05-19.md) | — | 每個 commit 的原因、方法、原理、新舊比較 |
 
 ⚠️ **已知衝突**：`cpp/src/utilities/version_info.cpp` 跟你的 GCC 12 修補衝突，套完要手動加回 `#if __GNUC__ >= 13` 守衛。詳見 `HOW_TO_APPLY.md`。
 
